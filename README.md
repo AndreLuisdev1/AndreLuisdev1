@@ -36,8 +36,8 @@ Projeto anterior, escrito à mão, com áreas separadas para cliente e organizad
 - **Stack:** Python (FastAPI), MySQL, JWT, React 19, TypeScript, Material UI, Docker
 
 ## Tecnologias
-- **Front-end:** Vue 3, Nuxt 4, React, TypeScript, Tailwind CSS, shadcn-vue, Material UI
-- **Back-end e dados:** Supabase, PostgreSQL (RLS, pgTAP, pgvector), Python com FastAPI, MySQL
+- **Front-end:** Vue 3, Nuxt 4, React, Next, TypeScript, Tailwind CSS, shadcn-vue, Material UI
+- **Back-end e dados:** Supabase, PostgreSQL (RLS, pgTAP, pgvector), Python com FastAPI, Java com Spring, C# com .NET, PHP com Laravel, MySQL
 - **Qualidade e entrega:** Vitest, Playwright, axe, GitHub Actions, Docker, Cloudflare Workers, Vercel
 
 ## Como trabalho com IA
